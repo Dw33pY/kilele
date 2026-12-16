@@ -1,0 +1,5 @@
+# PLACEHOLDER DOMAIN: replace kilele.example with your real domain.
+User-agent: *
+Allow: /
+
+Sitemap: https://kilele.example/sitemap.xml
